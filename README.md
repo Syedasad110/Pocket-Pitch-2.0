@@ -24,9 +24,6 @@ No build tools, dependencies, external images, fonts, music or network requests 
 ## Originality
 This project was made from scratch using canvas-drawn shapes and original code. It does not include or reference the images, audio, fonts, names, team data or other files from the supplied asset archive. The football genre and general idea of an arcade match are used as inspiration; the implementation and presentation here are independently created.
 
-## License
-MIT. See `LICENSE`.
-
 ## Version 2 improvements
 - More reliable substep ball/player collision handling.
 - One central keyboard-controlled player per team; teammates are CPU-controlled.
